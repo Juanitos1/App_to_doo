@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "App_to_do", "App_to_doo\App_to_do.csproj", "{E6F078F5-7752-424B-B59E-2ECDF1E427E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogService.WCF", "DogService.WCF\DogService.WCF.csproj", "{058EAB9E-F393-4D09-9390-C93FAE4F1001}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6F078F5-7752-424B-B59E-2ECDF1E427E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6F078F5-7752-424B-B59E-2ECDF1E427E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6F078F5-7752-424B-B59E-2ECDF1E427E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6F078F5-7752-424B-B59E-2ECDF1E427E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{058EAB9E-F393-4D09-9390-C93FAE4F1001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{058EAB9E-F393-4D09-9390-C93FAE4F1001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{058EAB9E-F393-4D09-9390-C93FAE4F1001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{058EAB9E-F393-4D09-9390-C93FAE4F1001}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {487629FC-7ED0-4992-82FC-024842160FEC}
+	EndGlobalSection
+EndGlobal

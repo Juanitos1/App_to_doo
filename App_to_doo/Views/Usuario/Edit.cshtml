@@ -1,0 +1,40 @@
+﻿@model App_to_do.Models.UsuarioViewModel
+
+@{
+    ViewData["Title"] = "Editar Usuario";
+}
+
+<link rel="stylesheet" href="~/css/login.css" />
+
+<div class="login-container">
+    <div class="card" style="width: 500px;">
+        <h1>Editar Usuario</h1>
+
+        <form asp-action="Edit" method="post">
+            <input type="hidden" asp-for="Id" />
+
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input asp-for="usr" />
+            </div>
+
+            <div class="form-group">
+                <label>Contraseña</label>
+                <input asp-for="pwd" type="password" />
+            </div>
+
+            <div class="form-group">
+                <label>Cargo</label>
+                <select asp-for="Cargo">
+                    <option value="Usuario">Usuario</option>
+                    <option value="Administrador">Administrador</option>
+                </select>
+            </div>
+
+            <button type="submit" style="width:50%; padding:6px;">Guardar Cambios</button>
+        </form>
+
+        <br />
+        <a href="/Usuario/Index">Volver a la Lista</a>
+    </div>
+</div>

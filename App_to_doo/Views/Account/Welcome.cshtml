@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Bienvenido";
+}
+
+<link rel="stylesheet" href="~/css/login.css" />
+
+<div class="login-container">
+    <div class="card">
+        <h1>Bienvenido al sistema</h1>
+
+        @if (ViewBag.Usuario != null)
+        {
+            <h3>Usuario: @ViewBag.Usuario</h3>
+        }
+
+        <p>Inicio de sesión correcto.</p>
+
+        <p><strong>Perrito del día</strong></p>
+
+        @if (!string.IsNullOrWhiteSpace(ViewBag.ImagenPerrito as string))
+        {
+            <img src="@ViewBag.ImagenPerrito"
+                 alt="Perrito del día"
+                 style="max-width:50%; border-radius:12px; display:block; margin:15px auto;" />
+        }
+        else
+        {
+            <p>@ViewBag.MensajePerrito</p>
+        }
+
+        <div>
+            <h4>Recomendación del día: <strong>El Silencio (1992)</strong></h4>
+            <p><strong>Este álbum es excelente</strong> porque reúne a cinco grandes músicos: cuatro talentos mexicanos y uno argentino.</p>
+            <p><strong>Integrantes:</strong></p>
+            <ul>
+                <li><strong>Saúl Hernández</strong> — Guitarra y voz</li>
+                <li><strong>Diego Herrera</strong> — Teclados, saxofón y percusión</li>
+                <li><strong>Sabo Romo</strong> — Bajo</li>
+                <li><strong>Alfonso André</strong> — Batería</li>
+                <li><strong>Alejandro Marcovich</strong> — Guitarra</li>
+            </ul>
+            <p>Uno de los discos más importantes del rock en español, lleno de atmósfera, poesía oscura y potencia musical.</p>
+        </div>
+
+        <br />
+        <a href="/Account/Login">Cerrar sesión</a>
+    </div>
+</div>
+

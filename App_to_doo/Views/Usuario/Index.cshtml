@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Lista de Usuarios";
+}
+
+<link rel="stylesheet" href="~/css/login.css" />
+
+<div class="login-container">
+    <div class="card" style="width: 800px; max-width: 95%;">
+        <h1>Gestión de Usuarios</h1>
+        <a href="/Usuario/Create" class="btn" style="background:#1f7ae0;">Nuevo Usuario</a>
+
+        <hr />
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Usuario</th>
+                    <th>Contraseña</th>
+                    <th>Cargo</th>
+                    <th>Accion</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Id</td>
+                        <td>@item.usr</td>
+                        <td>@item.pwd</td>
+                        <td><strong>@item.Cargo</strong></td>
+                        <td>
+                            <a href="/Usuario/Edit/@item.Id">Editar</a> |
+                            <form asp-action="Delete" method="post" style="display:inline;">
+                                <input type="hidden" name="id" value="@item.Id" />
+                                <button type="submit" onclick="return confirm('¿Eliminar este usuario?')">Eliminar</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <br />
+        <a href="/Account/Login">Volver al Inicio</a>
+    </div>
+</div>

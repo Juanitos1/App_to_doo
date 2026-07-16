@@ -1,0 +1,74 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    background: #39a8db;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #ffffff;
+    width: 620px;
+    max-width: 95%;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,.25);
+}
+
+    .card h1, .card h3, .card h4 {
+        margin-bottom: 12px;
+        color: #333;
+    }
+
+    .card p {
+        color: #555;
+        line-height: 1.6;
+    }
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    background: #1f7ae0;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+    button:hover {
+        background: #1665be;
+    }
+
+img {
+    max-width: 100% !important;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.dato-caifanes {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border-left: 6px solid #1f7ae0;
+}
